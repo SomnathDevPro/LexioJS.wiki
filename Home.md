@@ -16,7 +16,7 @@ With Lexio you can do:
 ```
 
 ## Get started with Lexio JS now!
-CDN: lexio-js.vercel.app/Lexio.min.js
+CDN: 
 ```
-https://cdn.jsdelivr.net/gh/SomnathDevPro/LexioJS@main/src/lexio.min.js
+lexio-js.vercel.app/Lexio.min.js
 ```
