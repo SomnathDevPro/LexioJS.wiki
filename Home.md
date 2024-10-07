@@ -12,10 +12,11 @@ With Lexio you can do:
   -NER
   -stemming
   -lemmatization
+  -feature extraction
 ```
 
 ## Get started with Lexio JS now!
-CDN
+CDN: lexio-js.vercel.app/Lexio.min.js
 ```
 https://cdn.jsdelivr.net/gh/SomnathDevPro/LexioJS@main/src/lexio.min.js
 ```
